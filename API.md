@@ -43,4 +43,8 @@ By adding job, you can then promote the citizen to any job.
 `citizen:add_component('stonehearth:job')
                :promote_to(job)`
 
+##### Job Aliases
+
+* stonehearth:jobs:worker
+
 Don't forget that a citizen object needs to be placed into the world.
